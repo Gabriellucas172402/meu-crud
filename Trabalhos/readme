@@ -1,0 +1,24 @@
+PRIMARY KEY-
+
+É uma restrição usada em bancos de dados relacionais.
+Define uma coluna (ou conjunto de colunas) que identifica unicamente cada registro em uma tabela.
+Não permite valores duplicados nem NULL.
+Exemplo: em uma tabela Clientes, a coluna id_cliente pode ser a PRIMARY KEY.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+AUTO_INCREMENT-
+
+É um atributo aplicado geralmente a colunas numéricas (como inteiros).
+Faz com que o banco de dados gere automaticamente o próximo valor sequencial ao inserir um novo registro.
+Muito usado junto com a PRIMARY KEY para criar identificadores únicos sem precisar informar manualmente.
+Exemplo: id_cliente INT PRIMARY KEY AUTO_INCREMENT.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+ENUM-
+
+É um tipo de dado especial que permite definir uma lista de valores possíveis para uma coluna.
+Garante que os dados inseridos sejam apenas um dos valores pré-definidos.
+Útil para campos com opções fixas, como status ou categorias.
+Exemplo: status ENUM('ativo', 'inativo', 'pendente').
